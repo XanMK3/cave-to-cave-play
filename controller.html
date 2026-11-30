@@ -8,16 +8,19 @@
     />
     <meta name="referrer" content="no-referrer" />
     <title>Cave to Cave — Phone Controller</title>
-    <script type="module" crossorigin src="/cave-to-cave-play/assets/controller-CnKJ2uW0.js"></script>
-    <link rel="modulepreload" crossorigin href="/cave-to-cave-play/assets/menu-view-DQewrcAH.js">
-    <link rel="stylesheet" crossorigin href="/cave-to-cave-play/assets/controller-D4x0dGhL.css">
+    <script type="module" crossorigin src="/cave-to-cave-play/assets/controller-BhU9zLli.js"></script>
+    <link rel="modulepreload" crossorigin href="/cave-to-cave-play/assets/menu-view-Cxraehoz.js">
+    <link rel="stylesheet" crossorigin href="/cave-to-cave-play/assets/controller-CmkgpwwO.css">
   </head>
   <body>
     <main class="controller">
       <header>
         <div class="identity">
           <h1>Cave to Cave</h1>
-          <p id="connection-status" role="status">Connecting…</p>
+          <div class="connection-summary">
+            <p id="connection-status" role="status">Connecting…</p>
+            <span id="connection-rtt" data-tone="neutral">— ms</span>
+          </div>
         </div>
         <div class="header-actions">
           <button
